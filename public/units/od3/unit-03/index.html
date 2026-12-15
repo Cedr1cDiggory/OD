@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OD3 Unit 3 · Letters to a Friend</title>
+  <style>
+@import url('https://fonts.loli.net/css2?family=Baloo+2:wght@600;700;800;900&family=Nunito:wght@700;800;900&display=swap');
+:root{--blue:#7bd5df;--blue-deep:#23899a;--pink:#f8b7d0;--green:#58cc02;--red:#ff4b4b;--yellow:#ffce59;--ink:#4b4b4b;--muted:#68727a;--line:#e5e5e5;--paper:#fff;--wash:#fffaf8;--radius:18px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font-family:'Nunito','Baloo 2','PingFang SC','Microsoft YaHei',sans-serif;font-size:17px;line-height:1.6}button,a{font:inherit}.page{width:min(100%,900px);margin:auto;padding:calc(18px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(56px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}.topbar{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px}.topbar a,.footer-nav a{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff;color:var(--ink);font-weight:900;text-decoration:none}.hero,.summary{position:relative;overflow:hidden;padding:30px;border:2px solid #57bcc8;border-bottom-width:5px;border-radius:26px;background:var(--blue);color:#fff}.eyebrow{margin:0 0 4px;font-size:14px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.hero h1,.summary h2{margin:0;font-family:'Baloo 2',sans-serif;font-size:clamp(34px,7vw,54px);font-weight:900;line-height:1.08;text-shadow:3px 3px 0 rgba(75,75,75,.55)}.hero .unit-title{margin:10px 0 0;font-size:clamp(20px,4vw,28px);font-weight:900}.hero .goal{max-width:720px;margin:16px 0 0;color:#fff;font-weight:800}.map{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.map a{min-height:58px;display:grid;place-items:center;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff;color:var(--ink);font-weight:900;text-decoration:none}.map a:nth-child(2){border-color:#f2cfda}.map a:nth-child(3){border-color:#f1d166}.map a:nth-child(4){border-color:#9ddb78}.section{padding:30px 0}.section h2{margin:0;font-family:'Baloo 2',sans-serif;font-size:clamp(28px,5vw,38px);font-weight:900;line-height:1.16}.purpose{display:inline-block;margin:12px 0 4px;padding:9px 16px;border:2px solid rgba(255,255,255,.7);border-bottom-width:4px;border-radius:999px;background:var(--pink);color:#fff;font-weight:900}.card{margin-top:16px;padding:20px;border:2px solid var(--line);border-bottom-width:4px;border-radius:var(--radius);background:var(--paper)}.card h3{margin:0 0 8px;font-size:20px}.vocab-figure{margin:16px 0 0;padding:10px;border:2px solid var(--line);border-bottom-width:4px;border-radius:20px;background:#fff}.vocab-figure img{display:block;width:100%;height:auto;border-radius:12px}.vocab-figure figcaption{margin-top:8px;color:var(--muted);font-size:13px;font-weight:800;text-align:center}.word-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.word-card{min-height:74px;padding:12px 16px;border:2px solid #c9e8ec;border-bottom-width:4px;border-radius:16px;background:#fff;text-align:left;color:var(--ink);cursor:pointer}.word-card strong,.word-card span{display:block}.word-card strong{font-size:18px}.word-card span{color:var(--muted);font-weight:800}.word-card:focus-visible,.choice:focus-visible,.topbar a:focus-visible,.map a:focus-visible,.footer-nav a:focus-visible{outline:4px solid var(--yellow);outline-offset:2px}.word-card.open{border-color:var(--pink);background:#fff5f8}.phrase-row,.keyword-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.chip{padding:8px 12px;border:2px solid var(--line);border-radius:999px;background:#fff;font-weight:900}.skill-grid,.rule-grid,.step-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}.mini-card,.rule,.step{padding:16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}.mini-card strong,.rule strong,.step strong{display:block;color:var(--blue-deep);font-size:17px}.point-list{margin:12px 0 0;padding-left:24px}.point-list li+li{margin-top:8px}.step b{display:inline-grid;width:34px;height:34px;margin-bottom:8px;place-items:center;border-radius:50%;background:var(--yellow);color:#755500}.example{padding:16px;border-left:6px solid var(--blue);border-radius:12px;background:#f0fbfc;font-weight:800}.expression{border-color:#f0d37a;background:#fffbea}.quiz{display:grid;gap:14px;margin-top:16px}.question{padding:18px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}.question p{margin:0 0 10px;font-weight:900}.choices{display:grid;gap:9px}.choice{min-height:48px;padding:10px 13px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:#fff;color:var(--ink);text-align:left;font-weight:800;cursor:pointer}.choice.selected{border-color:#e9a7c0;background:#fff0f5}.question.good{border-color:var(--green)}.question.bad{border-color:var(--red)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.action{min-height:50px;padding:10px 18px;border:2px solid #329ba8;border-bottom-width:4px;border-radius:16px;background:var(--blue);color:#fff;font-weight:900;cursor:pointer}.action.secondary{border-color:#c8c8c8;background:#fff;color:var(--ink)}.action:active,.choice:active,.word-card:active{transform:translateY(2px);border-bottom-width:2px}.report{min-height:28px;margin:12px 0 0;font-weight:900}.model{border-color:#b9dde2;background:#f5fcfd}.frames{display:grid;gap:10px;margin-top:14px}.frame{padding:12px 14px;border:2px dashed #d8b1c1;border-radius:14px;background:#fff}.paper-note{border-color:var(--green);background:#f5fff0}.summary{margin-top:16px}.summary .purpose{background:rgba(255,255,255,.5)}.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}.check-item{padding:14px;border:2px solid rgba(255,255,255,.75);border-radius:16px;background:rgba(255,255,255,.22);font-weight:900}.footer-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:22px}.source-note{margin:20px 0 0;color:var(--muted);font-size:13px;text-align:center}@media(pointer:coarse){body{font-size:18px}}@media(max-width:700px){.word-grid,.skill-grid,.rule-grid,.step-grid,.check-grid{grid-template-columns:1fr}.section{padding:24px 0}.hero,.summary{padding:24px}}@media(max-width:480px){.map{grid-template-columns:1fr 1fr}.page{overflow:hidden}.topbar{align-items:stretch}.topbar a{padding:8px 11px}.hero h1,.summary h2{font-size:32px}.card{padding:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* OD1/OD2 shared typography and complete vocabulary activity */
+:root{--body-font:'Nunito','Baloo 2','PingFang SC','Microsoft YaHei',sans-serif;--display-font:'Baloo 2',sans-serif;--green-deep:#2e8b00;--red-deep:#c91818}
+body{font-family:var(--body-font);font-size:17px;line-height:1.6}
+.hero h1,.summary h2,.section h2{font-family:var(--display-font);font-weight:900}
+.hero .goal,.card h3,.mini-card strong,.rule strong,.step strong{font-weight:900}
+.card p,.card li,.mini-card span,.rule span,.step span,.frame{font-family:var(--body-font);font-size:15px;font-weight:800;line-height:1.6}
+.point-list{font-size:15px;font-weight:800;line-height:1.6}
+.source-note{font-weight:700}
+.vocab-activity{padding:20px}
+.sort-label{margin:0 0 12px;color:var(--muted)}
+.bank{min-height:86px;display:flex;flex-wrap:wrap;gap:9px;align-items:flex-start;padding:12px;border:2px dashed #bdbdbd;border-radius:16px;background:#f7f7f7}
+.zones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.zone{min-width:0;min-height:148px;padding:14px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.zone h3{margin:0;color:var(--blue-deep);font-size:18px;font-weight:900}
+.zone small{display:block;margin:5px 0 10px;color:var(--muted);font-size:14px;font-weight:800;line-height:1.45}
+.zone-items{min-height:58px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.drag-chip{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;border:2px solid var(--line);border-bottom-width:4px;border-radius:999px;background:#fff;color:var(--ink);font-family:var(--body-font);font-size:14px;font-weight:900;line-height:1.25;cursor:grab;user-select:none;touch-action:manipulation}
+.drag-chip.dragging{opacity:.55}
+.drag-chip.tap-selected{border-color:var(--blue);background:#e7fafd;color:var(--blue-deep);box-shadow:0 0 0 3px rgba(123,213,223,.3)}
+.drop-zone.over,.drop-zone.tap-ready{border-color:var(--blue);background:#f0fbfc}
+.drag-chip.good{border-color:var(--green);background:#eaffdc;color:var(--green-deep)}
+.drag-chip.bad{border-color:var(--red);background:#ffe3e3;color:var(--red-deep)}
+.vocab-report{padding:11px 14px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.drag-chip:focus-visible,.zone:focus-visible,.bank:focus-visible{outline:4px solid var(--yellow);outline-offset:2px}
+.mind-map-figure img{display:block;width:auto;max-width:100%;max-height:760px;margin:0 auto;object-fit:contain}
+.writing-figure{width:min(100%,640px);margin:12px auto 16px;padding:8px;border:2px solid var(--line);border-bottom-width:4px;border-radius:18px;background:#fff}
+.writing-figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.writing-figure figcaption{margin-top:7px;color:var(--muted);font-size:13px;font-weight:800;text-align:center}
+.card h3.retell-subtitle{margin-top:18px}
+.retell-model{border-color:#b9dde2;background:#f5fcfd}
+.retell-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.retell-card{min-width:0;padding:16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.retell-card strong{display:block;margin-bottom:6px;color:var(--blue-deep);font-size:18px;font-weight:900}
+.retell-card p{margin:0}
+.summary{margin-top:26px;padding:34px 24px;border:2px solid var(--line);border-bottom-width:6px;border-radius:24px;background:#7bd5df;color:var(--ink);text-align:center}
+.summary h2{margin:0 0 18px;color:#fff;font-size:44px;line-height:1.1;text-shadow:4px 4px 0 var(--ink)}
+.summary-lead{display:inline-block;max-width:100%;margin:0 0 16px;padding:10px 22px;border:2px solid rgba(255,255,255,.75);border-bottom-width:4px;border-radius:999px;background:rgba(255,255,255,.5);color:#fff;font-size:19px;font-weight:900}
+.summary-check{margin:0 auto 18px;padding:13px 18px;border:2px solid rgba(255,255,255,.75);border-bottom-width:4px;border-radius:16px;background:rgba(255,255,255,.28);color:#fff;font-size:16px;font-weight:900;line-height:1.5}
+.summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left}
+.summary-card{min-width:0;padding:14px 16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff;color:var(--ink)}
+.summary-card .h{margin-bottom:6px;font-size:18px;font-weight:900}
+.summary-card p{margin:0;font-family:var(--body-font);font-size:15px;font-weight:800;line-height:1.6}
+.summary-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.summary-pill{display:inline-flex;padding:4px 9px;border:2px solid #e8bd3c;border-radius:999px;background:var(--yellow);color:var(--ink);font-size:13px;font-weight:900;line-height:1.25}
+@media(pointer:coarse){.drag-chip{min-height:50px;font-size:15px;padding:9px 14px}.bank{min-height:104px}.zone-items{min-height:72px}}
+@media(max-width:700px){.zones,.summary-grid,.retell-overview{grid-template-columns:1fr}}
+@media(max-width:480px){.summary{padding:26px 14px}.summary h2{font-size:34px}.summary-lead{font-size:17px;border-radius:28px}.summary-check{font-size:15px}}
+.grammar-pattern-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.grammar-pattern{min-width:0;padding:16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.grammar-pattern strong{display:block;color:var(--blue-deep);font-size:17px;font-weight:900}
+.grammar-formula{margin:9px 0;padding:9px 11px;border-radius:11px;background:#eaf9fb;color:var(--ink);font-size:14px;font-weight:900;line-height:1.45}
+.grammar-pattern p{margin:0}
+.grammar-example-list{display:grid;gap:10px;margin-top:14px}
+.grammar-sentence{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:2px solid #d8edf0;border-radius:14px;background:#f7fdfe;font-size:15px;font-weight:800;line-height:1.6}
+.grammar-sentence span{flex:0 0 auto;color:var(--green-deep);font-size:18px;font-weight:900}
+.watch-out{border-color:#f0a0a0;background:#fff1f1}
+.watch-out h3{color:var(--red-deep)}
+.grammar-quiz{display:grid;gap:14px;margin-top:16px}
+.grammar-question{padding:18px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.grammar-question p{margin:0 0 10px;font-weight:900}
+.grammar-choices{display:grid;gap:9px}
+.grammar-choice{min-height:48px;padding:10px 13px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:#fff;color:var(--ink);text-align:left;font-family:var(--body-font);font-weight:800;cursor:pointer}
+.grammar-choice.selected{border-color:#e9a7c0;background:#fff0f5}
+.grammar-question.good{border-color:var(--green)}
+.grammar-question.bad{border-color:var(--red)}
+.grammar-choice:focus-visible{outline:4px solid var(--yellow);outline-offset:2px}
+.grammar-choice:active{transform:translateY(2px);border-bottom-width:2px}
+.footer-nav{margin-top:32px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;min-width:0}
+.footer-nav a{min-height:52px;padding:12px 22px;border-color:var(--line);border-radius:16px;background:#7bd5df;color:#fff;font-size:16px;font-weight:900}
+.course-footer{margin-top:24px;color:var(--muted);font-size:14px;font-weight:700;text-align:center}
+@media(max-width:700px){.grammar-pattern-grid{grid-template-columns:1fr}}
+.listening-entry{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;padding:8px 16px;border:2px solid #fff;border-bottom-width:4px;border-radius:16px;background:#fff;color:#174a54;text-decoration:none;font-weight:900}
+.listening-postcard{--listen-ink:#244b54;--listen-line:#c2dfe2;margin:16px 0 0;scroll-margin-top:16px;border-color:var(--listen-line);color:var(--listen-ink)}
+.listening-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px;border-radius:14px;background:#e5f7f8}
+.listening-heading h3{margin:0;font:900 clamp(24px,5vw,34px)/1.1 var(--display-font)}
+.listening-label{margin:0 0 4px;color:#335f69;letter-spacing:.1em;text-transform:uppercase}
+.listening-stamp{flex:none;display:grid;place-items:center;width:52px;height:56px;border:2px dashed #935c28;border-radius:8px;background:#ffecb8;color:#76451c;transform:rotate(5deg)}
+.listening-steps{margin:0;padding:0;list-style:none;counter-reset:listening-step}
+.listening-steps>li{position:relative;margin:20px 0 0;padding-inline-start:45px;counter-increment:listening-step}
+.listening-steps>li::before{position:absolute;inset-inline-start:0;top:0;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#ffecb8;color:#684815;content:counter(listening-step);font-weight:900}
+.listening-postcard h4{margin:0;font-size:18px}.listening-postcard p{margin:6px 0 10px}
+.listening-postcard audio{display:block;width:100%;max-width:470px;min-height:48px}
+.listening-terms{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.listening-terms .chip{border-color:#e8d7a3;background:#fff9e9}
+.listening-postcard fieldset{min-inline-size:0;margin:10px 0 0;padding:8px 12px 12px;border:2px solid var(--listen-line);border-radius:14px}
+.listening-postcard legend{max-width:100%;padding-inline:5px;font-weight:900}
+.listening-options{display:flex;flex-wrap:wrap;gap:6px}
+.listening-options label{display:flex;align-items:center;gap:8px;min-height:48px;padding:6px 10px;border:2px solid #d9e7e9;border-radius:12px;cursor:pointer}
+.listening-options label:has(input:checked){border-color:#36828c;background:#e6f7f8}
+.listening-options input{margin:0;accent-color:#246674;width:18px;height:18px;flex:none}
+.listening-postcard [data-result="correct"]{border-color:#589442}.listening-postcard [data-result="retry"]{border-color:#b95050}
+.listening-feedback{margin:8px 0 0!important}.listening-feedback:empty{display:none}
+.listening-postcard .action:not(.secondary){background:#246674;border-color:#194b55}
+.listening-postcard details{margin-top:16px;border-top:2px dashed var(--listen-line)}
+.listening-postcard summary{min-height:48px;padding:12px 2px;cursor:pointer;font-weight:900}
+.listening-letter{margin:0;padding:14px 18px;border-inline-start:4px solid #75c1ca;background:#fff8e8;color:#3d403e;font-family:Georgia,serif}
+.listening-entry:focus-visible,.listening-postcard :focus-visible{outline:3px solid #965500;outline-offset:3px}
+.listening-print-only{display:none}
+@media(max-width:480px){.listening-steps>li{padding-inline-start:0;padding-top:38px}.listening-options{display:grid}.listening-options label{width:100%}}
+@media print{
+  body.print-listening{background:#fff;color:#000}
+  .print-listening .page{width:100%;padding:0;overflow:visible}
+  .print-listening .page>:not(#knowledge),.print-listening #knowledge>:not(#listening-postcard),.print-listening #listening-postcard .listening-screen-only{display:none!important}
+  .print-listening #knowledge,.print-listening #listening-postcard{margin:0;padding:0;border:0;color:#000}
+  .print-listening .listening-heading{padding:0;background:none}
+  .print-listening .listening-print-only{display:block}
+  .print-listening .listening-steps>li,.print-listening fieldset,.print-listening .listening-reply{break-inside:avoid}
+  .print-listening .listening-options label{min-height:30px;padding:2px 8px;border:0;background:none}
+  .print-listening .listening-options input{display:none}
+  .print-listening .listening-options label::before{content:"○"}
+  .print-listening #listening-postcard fieldset{border-color:#aaa}
+  .print-listening .listening-reply li{margin:8px 0;padding-bottom:9px;border-bottom:1px solid #555}
+}
+</style>
+</head>
+<body>
+  <main class="page" id="top">
+    <nav class="topbar" aria-label="Course navigation"><a href="../../../levels/od-level-3.html">← OD Level 3</a><a href="../../../index.html">Home</a></nav>
+    <header class="hero">
+      <p class="eyebrow">OD Level 3 · Unit 3</p>
+      <h1>Letters to a Friend</h1>
+      <p class="unit-title">Think · Explain · Write</p>
+      <p class="goal">Goal: Put events in order and use can, can&#x27;t, could, and couldn&#x27;t to describe life in a new place.</p>
+      <a class="listening-entry" href="#listening-postcard">▶ Try the listening activity</a>
+    </header>
+    <nav class="map" aria-label="Learning map"><a href="#vocabulary">Words</a><a href="#knowledge">Reading</a><a href="#grammar">Grammar</a><a href="#writing">Writing</a></nav>
+
+    <section class="section" id="vocabulary">
+      <h2>1 Key Vocabulary</h2>
+      <p class="purpose">Goal: use the picture, then tap or drag each word into the correct group.</p>
+      <figure class="vocab-figure"><img src="assets/images/vocabulary.webp" alt="Ten-picture vocabulary grid for Letters to a Friend"><figcaption>Look from left to right, top row first, then bottom row.</figcaption></figure>
+      <div class="card vocab-activity" data-activity="vocab-sort">
+        <h3>Sort the Words</h3>
+        <p class="sort-label">Move every word from the word bank to the best group.</p>
+        <div class="bank drop-zone" id="vocab-bank" data-zone="bank" role="button" tabindex="0" aria-label="Vocabulary word bank"><button class="drag-chip" type="button" draggable="true" data-id="v1" data-target="new-home" aria-pressed="false">packing</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v2" data-target="new-home" aria-pressed="false">moving</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v3" data-target="new-home" aria-pressed="false">meeting neighbors</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v4" data-target="new-home" aria-pressed="false">shopping</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v5" data-target="seasonal-activities" aria-pressed="false">ice skating</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v6" data-target="seasonal-activities" aria-pressed="false">fishing</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v7" data-target="seasonal-activities" aria-pressed="false">raking leaves</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v8" data-target="seasonal-activities" aria-pressed="false">dancing</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v9" data-target="seasonal-activities" aria-pressed="false">throwing snowballs</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v10" data-target="seasonal-activities" aria-pressed="false">sledding</button></div>
+        <div class="zones"><div class="zone drop-zone" data-zone="new-home" role="button" tabindex="0"><h3>Starting Somewhere New</h3><small>Things people do when they move to a new place.</small><div class="zone-items"></div></div>
+<div class="zone drop-zone" data-zone="seasonal-activities" role="button" tabindex="0"><h3>Activities Through the Seasons</h3><small>Things friends do in different seasons.</small><div class="zone-items"></div></div></div>
+        <div class="actions"><button class="action" id="check-vocabulary" type="button">Check Answers</button><button class="action secondary" id="reset-vocabulary" type="button">Start Over</button></div>
+        <p class="report vocab-report" id="vocabulary-report" aria-live="polite">Words left: 10 (done 0 / 10)</p>
+      </div>
+      <div class="card"><h3>Useful phrases</h3><div class="phrase-row"><span class="chip">hard work</span><span class="chip">rake leaves</span><span class="chip">elementary school</span><span class="chip">go back to</span><span class="chip">make friends</span><span class="chip">summer camp</span></div></div>
+    </section>
+
+    <section class="section" id="knowledge">
+      <h2>2 Knowledge List Guide</h2>
+      <p class="purpose">Goal: use the reading skill to organize key information.</p>
+      <article class="card listening-postcard" id="listening-postcard" aria-labelledby="listening-title">
+        <header class="listening-heading">
+          <div><p class="listening-label">OD3 Unit 3 · Listening</p><h3 id="listening-title">A Letter from a New Town</h3></div>
+          <span class="listening-stamp listening-screen-only" aria-hidden="true">✉</span>
+        </header>
+        <p class="listening-print-only">Name: _______________________ &nbsp; Date: ______________</p>
+        <p><strong>Goal:</strong> Listen for what happened first, next, and now.</p>
+        <ol class="listening-steps">
+          <li>
+            <h4>Warm up</h4>
+            <p>Say these phrases. Which one do you do before you move?</p>
+            <div class="listening-terms"><span class="chip">pack boxes</span><span class="chip">meet a neighbor</span><span class="chip">go sledding</span></div>
+          </li>
+          <li>
+            <h4>Listen twice</h4>
+            <p>First, listen for who wrote the letter. Then listen for what the writer did in winter.</p>
+            <div class="listening-screen-only">
+              <audio controls preload="none" src="assets/audio/a-letter-from-a-new-town.mp3" aria-label="A Letter from a New Town audio"></audio>
+              <p>Original practice letter · AI-generated voice</p>
+              <a href="assets/audio/a-letter-from-a-new-town.mp3" download>Download MP3</a>
+            </div>
+          </li>
+          <li>
+            <h4>Check what you heard</h4>
+            <form id="listening-quiz">
+              <fieldset data-answer="maya" data-clue="Listen for the name after ‘Your friend’." data-explanation="Maya signs the letter.">
+                <legend>1. Who wrote the letter?</legend>
+                <div class="listening-options"><label><input type="radio" name="writer" value="zoe"> Zoe</label><label><input type="radio" name="writer" value="maya"> Maya</label><label><input type="radio" name="writer" value="ben"> Ben</label></div>
+                <p class="listening-feedback listening-screen-only"></p>
+              </fieldset>
+              <fieldset data-answer="boxes" data-clue="Listen for what Maya did before she moved." data-explanation="Maya packed boxes before she moved.">
+                <legend>2. What did Maya do first?</legend>
+                <div class="listening-options"><label><input type="radio" name="first" value="snow"> She went sledding.</label><label><input type="radio" name="first" value="ben"> She met Ben.</label><label><input type="radio" name="first" value="boxes"> She packed boxes.</label></div>
+                <p class="listening-feedback listening-screen-only"></p>
+              </fieldset>
+              <fieldset data-answer="sled" data-clue="Listen for the activity after ‘but we could’." data-explanation="Maya and Ben could go sledding on the hill.">
+                <legend>3. What could Maya and Ben do in winter?</legend>
+                <div class="listening-options"><label><input type="radio" name="winter" value="sled"> Go sledding</label><label><input type="radio" name="winter" value="skate"> Skate</label><label><input type="radio" name="winter" value="swim"> Swim</label></div>
+                <p class="listening-feedback listening-screen-only"></p>
+              </fieldset>
+              <div class="actions listening-screen-only"><button class="action" type="submit">Check Answers</button><button class="action secondary" type="reset">Start Over</button></div>
+              <p class="report listening-screen-only" id="listening-report" role="status"></p>
+            </form>
+          </li>
+        </ol>
+        <details class="listening-screen-only">
+          <summary>Read the letter / Transcript</summary>
+          <blockquote class="listening-letter" id="listening-transcript">
+            <p>Dear Zoe,</p>
+            <p>Last fall, we packed our boxes and moved to a new town. At first, I felt lonely. Then I met my neighbor Ben. In winter, we couldn't skate, but we could go sledding on the hill. Now I have a good friend, and I feel at home. Can you visit me this summer?</p>
+            <p>Your friend, Maya</p>
+          </blockquote>
+        </details>
+        <div class="listening-reply">
+          <h4>On paper · Write back to Maya</h4>
+          <p>Start with “Dear Maya,”. Say if you can visit. Then tell Maya what you can do together. Sign your name.</p>
+          <ol class="listening-print-only"><li>Greeting</li><li>Your answer</li><li>Your idea</li><li>Sign your name</li></ol>
+          <button class="action secondary listening-screen-only" id="print-listening" type="button">Print Worksheet</button>
+        </div>
+      </article>
+      <div class="card"><h3>Sequence of Events</h3><p>As you read a story, notice the order in which things happen. Time words and changing seasons can show the sequence.</p><div class="skill-grid"><div class="mini-card"><strong>First</strong><span>The family packs its boxes.</span></div>
+<div class="mini-card"><strong>Then</strong><span>The family moves to a new home.</span></div></div></div>
+      <div class="card"><h3>Reading anchors</h3><ul class="point-list"><li>Moving is hard work, and meeting neighbors is not easy at first.</li>
+<li>School starts in September, and the weather gets colder.</li>
+<li>The friends rake leaves, throw snowballs, go sledding, and skate on a lake.</li>
+<li>By summer, the writer has made friends and is ready for summer camp.</li></ul></div>
+    </section>
+
+    <section class="section" id="mind-map">
+      <h2>3 Mind Map Workshop</h2>
+      <p class="purpose">Goal: organize the reading and retell it in order.</p>
+      <figure class="vocab-figure mind-map-figure"><img src="assets/images/mind-map.webp" alt="Letters to a Friend chronological reading-retell mind map"><figcaption>Follow Sati&#x27;s letters clockwise from July to June and notice how her feelings change.</figcaption></figure>
+      <div class="retell-overview">
+        <article class="retell-card"><strong>Words</strong><p>first, then, in winter, later, by summer</p></article>
+        <article class="retell-card"><strong>Story</strong><p>A child moves to a new town, experiences the seasons, and slowly makes new friends.</p></article>
+        <article class="retell-card"><strong>Big Question</strong><p>How can a new place begin to feel like home?</p></article>
+      </div>
+      <div class="card model retell-model"><h3>Try this retell</h3><p>First, the family packs its boxes and moves to a new town. Then school starts, and the writer meets neighbors and rakes leaves with new friends. In winter, the friends throw snowballs, go sledding, and try ice skating. Later, the weather becomes warmer. By summer, the writer has made good friends and is ready for summer camp.</p></div>
+    </section>
+
+    <section class="section" id="grammar">
+      <h2>4 Grammar and Expression</h2>
+      <p class="purpose">Goal: understand the pattern, study examples, and use the grammar in a clear sentence.</p>
+      <div class="card"><h3>Can: statements and yes / no questions</h3><div class="rule-grid"><div class="rule"><strong>Affirmative</strong><span>Use can + base verb: I can help. She can skate.</span></div>
+<div class="rule"><strong>Negative</strong><span>Put not after can: I cannot help. / I can&#x27;t help.</span></div>
+<div class="rule"><strong>Question</strong><span>Move can before the subject: Can you help pack this box?</span></div>
+<div class="rule"><strong>Past ability</strong><span>Use could / couldn&#x27;t for ability in the past.</span></div></div></div>
+      <div class="card"><h3>Pattern Builder</h3><p>Read each pattern from left to right. Then say the example aloud.</p><div class="grammar-pattern-grid"><article class="grammar-pattern"><strong>Present ability</strong><div class="grammar-formula">subject + can + base verb</div><p>Maria can skate.</p></article>
+<article class="grammar-pattern"><strong>Present negative</strong><div class="grammar-formula">subject + can&#x27;t + base verb</div><p>I can&#x27;t ski here.</p></article>
+<article class="grammar-pattern"><strong>Yes / no question</strong><div class="grammar-formula">Can + subject + base verb?</div><p>Can you help?</p></article>
+<article class="grammar-pattern"><strong>Past ability</strong><div class="grammar-formula">subject + could / couldn&#x27;t + base verb</div><p>We could fish.</p></article></div></div>
+      <div class="card"><h3>Examples in Context</h3><div class="grammar-example-list"><div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>I can meet my new neighbors.</div>
+<div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>She can&#x27;t go sledding in summer.</div>
+<div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>Could you skate last winter?</div>
+<div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>We couldn&#x27;t ski, but we could fish.</div></div></div>
+      <div class="card watch-out"><h3>Watch Out!</h3><p>Never add -s or to after can or could. Say She can skate, not She can skates or She can to skate.</p></div>
+      <div class="card expression"><h3>Expression to remember</h3><p>Use but to join contrasting ideas: We couldn&#x27;t go skiing, but we could go fishing.</p></div>
+      <div class="card" data-activity="grammar-practice">
+        <h3>Grammar Practice</h3>
+        <p>Choose one answer for each sentence. Then check your work.</p>
+        <div class="grammar-quiz"><article class="grammar-question" data-answer="0"><p>1. She can ___ leaves.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">rake</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">rakes</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">raking</button></div></article>
+<article class="grammar-question" data-answer="1"><p>2. ___ you help pack?</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">Do</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">Can</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">Are</button></div></article>
+<article class="grammar-question" data-answer="1"><p>3. Last winter, we ___ skate.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">can</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">could</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">are</button></div></article>
+<article class="grammar-question" data-answer="0"><p>4. I ___ ski, but I could fish.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">couldn&#x27;t</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">can&#x27;t not</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">didn&#x27;t could</button></div></article></div>
+        <div class="actions"><button class="action" id="check-grammar" type="button">Check Answers</button><button class="action secondary" id="reset-grammar" type="button">Start Over</button></div>
+        <p class="report" id="grammar-report" aria-live="polite">Choose one answer for each question.</p>
+      </div>
+    </section>
+
+    <section class="section" id="challenge">
+      <h2>5 Challenge Practice</h2>
+      <p class="purpose">Goal: combine reading clues, vocabulary, and grammar to solve each problem.</p>
+      <div class="quiz"><article class="question" data-answer="0"><p>1. Which sequence correctly follows Sati&#x27;s letters?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">unpacking → colder weather → snow activities → summer-camp plans</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">snow activities → unpacking → summer camp → falling leaves</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">summer camp → moving → school problems → winter</button></div></article>
+<article class="question" data-answer="0"><p>2. Which detail best shows that Sati&#x27;s feelings change over time?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">She first feels lonely, but later says she has made good friends.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Her father works at a hospital.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">She keeps writing the date on every letter.</button></div></article>
+<article class="question" data-answer="1"><p>3. Why is the January letter important to the sequence?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">It introduces Nisha as a new classmate.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">It shows Sati beginning to enjoy winter activities with friends.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">It explains why the family moves away from Minnesota.</button></div></article>
+<article class="question" data-answer="0"><p>4. Which sentence correctly contrasts two past abilities?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">We couldn&#x27;t ski, but we could fish.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">We can&#x27;t skied, but we can fished.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">We couldn&#x27;t to ski, but could fishing.</button></div></article>
+<article class="question" data-answer="0"><p>5. Which question correctly asks about present ability?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">Can Emily skate on the lake?</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Does Emily can skate on the lake?</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">Can Emily skates on the lake?</button></div></article>
+<article class="question" data-answer="1"><p>6. What is the best conclusion from the final letter?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">New places remain difficult forever.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Trying new activities and meeting people help Sati feel at home.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">Warm weather makes friendship unnecessary.</button></div></article></div>
+      <div class="actions"><button class="action" id="check-challenge" type="button">Check Answers</button><button class="action secondary" id="reset-challenge" type="button">Start Over</button></div>
+      <p class="report" id="challenge-report" aria-live="polite">Choose one answer for each question.</p>
+    </section>
+
+    <section class="section" id="writing">
+      <h2>6 Writing Task</h2>
+      <p class="purpose">Goal: plan a paragraph and write it on paper.</p>
+      <div class="card"><h3>Write about why people move to your town.</h3><p>Use can, can&#x27;t, could, or couldn&#x27;t. Use but to combine contrasting sentences.</p></div>
+      <div class="card model"><h3>Model paragraph</h3><figure class="writing-figure"><img src="assets/images/writing-model.webp" alt="Picture support for the model paragraph: Write about why people move to your town" loading="lazy"><figcaption>Look at the picture, then read the model paragraph.</figcaption></figure><p>Now I live in Morrisville, but I lived in Elmford before. People move to Morrisville because it is beautiful. It is in the mountains, so you can go skiing and mountain climbing. In Elmford we couldn&#x27;t go skiing, but we could go fishing in the lake. Morrisville has a very good university, but it doesn&#x27;t have a good hospital.</p></div>
+      <div class="card"><h3>Sentence frames</h3><div class="frames"><div class="frame">Now I live in ___, but I lived in ___ before.</div>
+<div class="frame">People move here because ___.</div>
+<div class="frame">Here you can ___, but you can&#x27;t ___.</div>
+<div class="frame">Before, we could ___, but we couldn&#x27;t ___.</div></div></div>
+      <div class="card paper-note"><h3>Paper task</h3><p>Write your complete paragraph neatly on paper. Check capitals, punctuation, and the unit grammar. Then give it to your teacher.</p></div>
+    </section>
+
+    <section class="section summary" id="wrap-up">
+      <h2>7 Wrap-Up</h2>
+      <p class="summary-lead">Great work! Check what you can do now.</p>
+      <div class="summary-check">Goal: review the unit words, reading skill, grammar, and paper writing.</div>
+      <div class="summary-grid"><div class="summary-card"><div class="h">Words</div><p>I can name activities in a new town.</p><div class="summary-pills"><span class="summary-pill">packing</span><span class="summary-pill">moving</span><span class="summary-pill">meeting neighbors</span><span class="summary-pill">shopping</span></div></div>
+<div class="summary-card"><div class="h">Reading</div><p>I can retell events in sequence.</p></div>
+<div class="summary-card"><div class="h">Grammar</div><p>I can use can, can&#x27;t, could, and couldn&#x27;t.</p></div>
+<div class="summary-card"><div class="h">Writing</div><p>I can write reasons people move on paper.</p></div></div>
+    </section>
+
+    <nav class="footer-nav" aria-label="Page shortcuts"><a href="#top">Back to Top</a><a href="#vocabulary">Words</a><a href="#challenge">Practice</a><a href="#writing">Paper Draft</a></nav>
+    <footer class="course-footer">OD3 Unit 3 · Letters to a Friend</footer>
+  </main>
+  <script>
+const listeningQuiz=document.querySelector('#listening-quiz');
+const listeningReport=document.querySelector('#listening-report');
+const listeningQuestions=[...listeningQuiz.querySelectorAll('fieldset')];
+function clearListeningResult(question){
+  delete question.dataset.result;
+  question.querySelector('.listening-feedback').textContent='';
+}
+listeningQuiz.addEventListener('submit',(event)=>{
+  event.preventDefault();
+  const firstUnanswered=listeningQuestions.find((question)=>!question.querySelector(':checked'));
+  if(firstUnanswered){
+    listeningReport.textContent='Choose an answer for each question before checking.';
+    firstUnanswered.querySelector('input').focus();
+    return;
+  }
+  let score=0;
+  listeningQuestions.forEach((question)=>{
+    const correct=question.querySelector(':checked').value===question.dataset.answer;
+    if(correct)score++;
+    question.dataset.result=correct?'correct':'retry';
+    question.querySelector('.listening-feedback').textContent=correct
+      ?`Correct! ${question.dataset.explanation}`
+      :`Try again. ${question.dataset.clue}`;
+  });
+  listeningReport.textContent=score===listeningQuestions.length
+    ?`All ${score} correct! Now write back to Maya.`
+    :`${score} of ${listeningQuestions.length} correct. Listen again and use the clues.`;
+});
+listeningQuiz.addEventListener('change',(event)=>{
+  clearListeningResult(event.target.closest('fieldset'));
+  listeningReport.textContent='';
+});
+listeningQuiz.addEventListener('reset',()=>{
+  listeningQuestions.forEach(clearListeningResult);
+  listeningReport.textContent='';
+});
+document.querySelector('#print-listening').addEventListener('click',()=>{
+  document.body.classList.add('print-listening');
+  window.print();
+});
+window.addEventListener('afterprint',()=>document.body.classList.remove('print-listening'));
+
+const vocabActivity=document.querySelector('[data-activity="vocab-sort"]');
+if(vocabActivity){
+  const vocabBank=vocabActivity.querySelector('#vocab-bank');
+  const vocabChips=[...vocabActivity.querySelectorAll('.drag-chip')];
+  const vocabDrops=[vocabBank,...vocabActivity.querySelectorAll('.zone')];
+  const vocabReport=vocabActivity.querySelector('#vocabulary-report');
+  let selectedVocab=null;
+  let draggedVocabId='';
+
+  const vocabBox=(drop)=>drop.classList.contains('zone')?drop.querySelector('.zone-items'):drop;
+  const vocabZone=(chip)=>chip.parentElement.closest('[data-zone]').dataset.zone;
+  const clearVocabMarks=()=>vocabChips.forEach((chip)=>chip.classList.remove('good','bad'));
+  const clearVocabSelection=()=>{
+    vocabChips.forEach((chip)=>{chip.classList.remove('tap-selected');chip.setAttribute('aria-pressed','false');});
+    vocabDrops.forEach((drop)=>drop.classList.remove('tap-ready','over'));
+    selectedVocab=null;
+  };
+  const updateVocabReport=()=>{
+    const done=vocabChips.filter((chip)=>vocabZone(chip)!=='bank').length;
+    vocabReport.textContent=`Words left: ${vocabChips.length-done} (done ${done} / ${vocabChips.length})`;
+  };
+  const moveVocab=(chip,drop)=>{
+    vocabBox(drop).appendChild(chip);
+    clearVocabMarks();
+    updateVocabReport();
+    clearVocabSelection();
+  };
+  const selectVocab=(chip)=>{
+    if(selectedVocab===chip){clearVocabSelection();return;}
+    clearVocabSelection();
+    selectedVocab=chip;
+    chip.classList.add('tap-selected');
+    chip.setAttribute('aria-pressed','true');
+    vocabDrops.forEach((drop)=>drop.classList.add('tap-ready'));
+  };
+
+  vocabChips.forEach((chip)=>{
+    chip.addEventListener('dragstart',(event)=>{
+      draggedVocabId=chip.dataset.id;
+      chip.classList.add('dragging');
+      event.dataTransfer.effectAllowed='move';
+      event.dataTransfer.setData('text/plain',draggedVocabId);
+    });
+    chip.addEventListener('dragend',()=>chip.classList.remove('dragging'));
+  });
+  vocabDrops.forEach((drop)=>{
+    drop.addEventListener('dragover',(event)=>event.preventDefault());
+    drop.addEventListener('dragenter',()=>drop.classList.add('over'));
+    drop.addEventListener('dragleave',(event)=>{if(!drop.contains(event.relatedTarget))drop.classList.remove('over');});
+    drop.addEventListener('drop',(event)=>{
+      event.preventDefault();
+      const id=event.dataTransfer.getData('text/plain')||draggedVocabId;
+      const chip=vocabChips.find((item)=>item.dataset.id===id);
+      if(chip)moveVocab(chip,drop);
+    });
+  });
+  vocabActivity.addEventListener('click',(event)=>{
+    const chip=event.target.closest('.drag-chip');
+    if(chip){selectVocab(chip);return;}
+    const drop=event.target.closest('.drop-zone');
+    if(drop&&selectedVocab){moveVocab(selectedVocab,drop);}
+  });
+  vocabActivity.addEventListener('keydown',(event)=>{
+    if(event.key!=='Enter'&&event.key!==' ')return;
+    const chip=event.target.closest('.drag-chip');
+    const drop=event.target.closest('.drop-zone');
+    if(chip){event.preventDefault();selectVocab(chip);}
+    else if(drop&&selectedVocab){event.preventDefault();moveVocab(selectedVocab,drop);}
+  });
+  vocabActivity.querySelector('#check-vocabulary').addEventListener('click',()=>{
+    let correct=0;
+    vocabChips.forEach((chip)=>{
+      const ok=vocabZone(chip)===chip.dataset.target;
+      chip.classList.toggle('good',ok);
+      chip.classList.toggle('bad',!ok);
+      if(ok)correct++;
+    });
+    vocabReport.textContent=correct===vocabChips.length
+      ?`Check result: ${correct} / ${vocabChips.length}, all correct!`
+      :`Check result: ${correct} / ${vocabChips.length} (${vocabChips.length-correct} still need a change)`;
+    clearVocabSelection();
+  });
+  vocabActivity.querySelector('#reset-vocabulary').addEventListener('click',()=>{
+    clearVocabSelection();
+    clearVocabMarks();
+    [...vocabChips].sort(()=>Math.random()-.5).forEach((chip)=>vocabBank.appendChild(chip));
+    updateVocabReport();
+  });
+  updateVocabReport();
+}
+
+const grammarActivity=document.querySelector('[data-activity="grammar-practice"]');
+if(grammarActivity){
+  const grammarQuestions=[...grammarActivity.querySelectorAll('.grammar-question')];
+  const grammarReport=grammarActivity.querySelector('#grammar-report');
+
+  grammarQuestions.forEach((question)=>{
+    question.querySelectorAll('.grammar-choice').forEach((button)=>{
+      button.addEventListener('click',()=>{
+        question.querySelectorAll('.grammar-choice').forEach((item)=>{
+          item.classList.remove('selected');
+          item.setAttribute('aria-pressed','false');
+        });
+        button.classList.add('selected');
+        button.setAttribute('aria-pressed','true');
+        question.classList.remove('good','bad');
+      });
+    });
+  });
+
+  grammarActivity.querySelector('#check-grammar').addEventListener('click',()=>{
+    let correct=0;
+    let answered=0;
+    grammarQuestions.forEach((question)=>{
+      const selected=question.querySelector('.grammar-choice.selected');
+      question.classList.remove('good','bad');
+      if(!selected)return;
+      answered+=1;
+      const isCorrect=Number(selected.dataset.choice)===Number(question.dataset.answer);
+      question.classList.add(isCorrect?'good':'bad');
+      if(isCorrect)correct+=1;
+    });
+    if(answered<grammarQuestions.length){
+      grammarReport.textContent=`Answer all ${grammarQuestions.length} questions before checking.`;
+    }else if(correct===grammarQuestions.length){
+      grammarReport.textContent=`Excellent! ${correct}/${grammarQuestions.length} correct.`;
+    }else{
+      grammarReport.textContent=`You have ${correct}/${grammarQuestions.length} correct. Check the red cards and try again.`;
+    }
+  });
+
+  grammarActivity.querySelector('#reset-grammar').addEventListener('click',()=>{
+    grammarQuestions.forEach((question)=>{
+      question.classList.remove('good','bad');
+      question.querySelectorAll('.grammar-choice').forEach((item)=>{
+        item.classList.remove('selected');
+        item.setAttribute('aria-pressed','false');
+      });
+    });
+    grammarReport.textContent='Choose one answer for each question.';
+  });
+}
+
+const questions=[...document.querySelectorAll('.question')];
+questions.forEach((question)=>{
+  question.querySelectorAll('.choice').forEach((button)=>{
+    button.addEventListener('click',()=>{
+      question.querySelectorAll('.choice').forEach((item)=>{
+        item.classList.remove('selected');
+        item.setAttribute('aria-pressed','false');
+      });
+      button.classList.add('selected');
+      button.setAttribute('aria-pressed','true');
+      question.classList.remove('good','bad');
+    });
+  });
+});
+
+const report=document.querySelector('#challenge-report');
+document.querySelector('#check-challenge').addEventListener('click',()=>{
+  let correct=0;
+  let answered=0;
+  questions.forEach((question)=>{
+    const selected=question.querySelector('.choice.selected');
+    question.classList.remove('good','bad');
+    if(!selected){return;}
+    answered+=1;
+    if(Number(selected.dataset.choice)===Number(question.dataset.answer)){
+      correct+=1;
+      question.classList.add('good');
+    }else{
+      question.classList.add('bad');
+    }
+  });
+  if(answered<questions.length){
+    report.textContent=`Answer all ${questions.length} questions before checking.`;
+  }else if(correct===questions.length){
+    report.textContent=`Excellent! ${correct}/${questions.length} correct.`;
+  }else{
+    report.textContent=`You have ${correct}/${questions.length} correct. Check the red cards and try again.`;
+  }
+});
+
+document.querySelector('#reset-challenge').addEventListener('click',()=>{
+  questions.forEach((question)=>{
+    question.classList.remove('good','bad');
+    question.querySelectorAll('.choice').forEach((item)=>{
+      item.classList.remove('selected');
+      item.setAttribute('aria-pressed','false');
+    });
+  });
+  report.textContent='Choose one answer for each question.';
+});
+</script>
+</body>
+</html>

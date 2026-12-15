@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OD3 Unit 17 · My Journey with Captain Magellan</title>
+  <style>
+@import url('https://fonts.loli.net/css2?family=Baloo+2:wght@600;700;800;900&family=Nunito:wght@700;800;900&display=swap');
+:root{--blue:#7bd5df;--blue-deep:#23899a;--pink:#f8b7d0;--green:#58cc02;--red:#ff4b4b;--yellow:#ffce59;--ink:#4b4b4b;--muted:#68727a;--line:#e5e5e5;--paper:#fff;--wash:#fffaf8;--radius:18px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font-family:'Nunito','Baloo 2','PingFang SC','Microsoft YaHei',sans-serif;font-size:17px;line-height:1.6}button,a{font:inherit}.page{width:min(100%,900px);margin:auto;padding:calc(18px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(56px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}.topbar{display:flex;justify-content:space-between;gap:12px;margin-bottom:14px}.topbar a,.footer-nav a{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff;color:var(--ink);font-weight:900;text-decoration:none}.hero,.summary{position:relative;overflow:hidden;padding:30px;border:2px solid #57bcc8;border-bottom-width:5px;border-radius:26px;background:var(--blue);color:#fff}.eyebrow{margin:0 0 4px;font-size:14px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.hero h1,.summary h2{margin:0;font-family:'Baloo 2',sans-serif;font-size:clamp(34px,7vw,54px);font-weight:900;line-height:1.08;text-shadow:3px 3px 0 rgba(75,75,75,.55)}.hero .unit-title{margin:10px 0 0;font-size:clamp(20px,4vw,28px);font-weight:900}.hero .goal{max-width:720px;margin:16px 0 0;color:#fff;font-weight:800}.map{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.map a{min-height:58px;display:grid;place-items:center;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff;color:var(--ink);font-weight:900;text-decoration:none}.map a:nth-child(2){border-color:#f2cfda}.map a:nth-child(3){border-color:#f1d166}.map a:nth-child(4){border-color:#9ddb78}.section{padding:30px 0}.section h2{margin:0;font-family:'Baloo 2',sans-serif;font-size:clamp(28px,5vw,38px);font-weight:900;line-height:1.16}.purpose{display:inline-block;margin:12px 0 4px;padding:9px 16px;border:2px solid rgba(255,255,255,.7);border-bottom-width:4px;border-radius:999px;background:var(--pink);color:#fff;font-weight:900}.card{margin-top:16px;padding:20px;border:2px solid var(--line);border-bottom-width:4px;border-radius:var(--radius);background:var(--paper)}.card h3{margin:0 0 8px;font-size:20px}.vocab-figure{margin:16px 0 0;padding:10px;border:2px solid var(--line);border-bottom-width:4px;border-radius:20px;background:#fff}.vocab-figure img{display:block;width:100%;height:auto;border-radius:12px}.vocab-figure figcaption{margin-top:8px;color:var(--muted);font-size:13px;font-weight:800;text-align:center}.word-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.word-card{min-height:74px;padding:12px 16px;border:2px solid #c9e8ec;border-bottom-width:4px;border-radius:16px;background:#fff;text-align:left;color:var(--ink);cursor:pointer}.word-card strong,.word-card span{display:block}.word-card strong{font-size:18px}.word-card span{color:var(--muted);font-weight:800}.word-card:focus-visible,.choice:focus-visible,.topbar a:focus-visible,.map a:focus-visible,.footer-nav a:focus-visible{outline:4px solid var(--yellow);outline-offset:2px}.word-card.open{border-color:var(--pink);background:#fff5f8}.phrase-row,.keyword-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.chip{padding:8px 12px;border:2px solid var(--line);border-radius:999px;background:#fff;font-weight:900}.skill-grid,.rule-grid,.step-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}.mini-card,.rule,.step{padding:16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}.mini-card strong,.rule strong,.step strong{display:block;color:var(--blue-deep);font-size:17px}.point-list{margin:12px 0 0;padding-left:24px}.point-list li+li{margin-top:8px}.step b{display:inline-grid;width:34px;height:34px;margin-bottom:8px;place-items:center;border-radius:50%;background:var(--yellow);color:#755500}.example{padding:16px;border-left:6px solid var(--blue);border-radius:12px;background:#f0fbfc;font-weight:800}.expression{border-color:#f0d37a;background:#fffbea}.quiz{display:grid;gap:14px;margin-top:16px}.question{padding:18px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}.question p{margin:0 0 10px;font-weight:900}.choices{display:grid;gap:9px}.choice{min-height:48px;padding:10px 13px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:#fff;color:var(--ink);text-align:left;font-weight:800;cursor:pointer}.choice.selected{border-color:#e9a7c0;background:#fff0f5}.question.good{border-color:var(--green)}.question.bad{border-color:var(--red)}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.action{min-height:50px;padding:10px 18px;border:2px solid #329ba8;border-bottom-width:4px;border-radius:16px;background:var(--blue);color:#fff;font-weight:900;cursor:pointer}.action.secondary{border-color:#c8c8c8;background:#fff;color:var(--ink)}.action:active,.choice:active,.word-card:active{transform:translateY(2px);border-bottom-width:2px}.report{min-height:28px;margin:12px 0 0;font-weight:900}.model{border-color:#b9dde2;background:#f5fcfd}.frames{display:grid;gap:10px;margin-top:14px}.frame{padding:12px 14px;border:2px dashed #d8b1c1;border-radius:14px;background:#fff}.paper-note{border-color:var(--green);background:#f5fff0}.summary{margin-top:16px}.summary .purpose{background:rgba(255,255,255,.5)}.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}.check-item{padding:14px;border:2px solid rgba(255,255,255,.75);border-radius:16px;background:rgba(255,255,255,.22);font-weight:900}.footer-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:22px}.source-note{margin:20px 0 0;color:var(--muted);font-size:13px;text-align:center}@media(pointer:coarse){body{font-size:18px}}@media(max-width:700px){.word-grid,.skill-grid,.rule-grid,.step-grid,.check-grid{grid-template-columns:1fr}.section{padding:24px 0}.hero,.summary{padding:24px}}@media(max-width:480px){.map{grid-template-columns:1fr 1fr}.page{overflow:hidden}.topbar{align-items:stretch}.topbar a{padding:8px 11px}.hero h1,.summary h2{font-size:32px}.card{padding:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* OD1/OD2 shared typography and complete vocabulary activity */
+:root{--body-font:'Nunito','Baloo 2','PingFang SC','Microsoft YaHei',sans-serif;--display-font:'Baloo 2',sans-serif;--green-deep:#2e8b00;--red-deep:#c91818}
+body{font-family:var(--body-font);font-size:17px;line-height:1.6}
+.hero h1,.summary h2,.section h2{font-family:var(--display-font);font-weight:900}
+.hero .goal,.card h3,.mini-card strong,.rule strong,.step strong{font-weight:900}
+.card p,.card li,.mini-card span,.rule span,.step span,.frame{font-family:var(--body-font);font-size:15px;font-weight:800;line-height:1.6}
+.point-list{font-size:15px;font-weight:800;line-height:1.6}
+.source-note{font-weight:700}
+.vocab-activity{padding:20px}
+.sort-label{margin:0 0 12px;color:var(--muted)}
+.bank{min-height:86px;display:flex;flex-wrap:wrap;gap:9px;align-items:flex-start;padding:12px;border:2px dashed #bdbdbd;border-radius:16px;background:#f7f7f7}
+.zones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.zone{min-width:0;min-height:148px;padding:14px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.zone h3{margin:0;color:var(--blue-deep);font-size:18px;font-weight:900}
+.zone small{display:block;margin:5px 0 10px;color:var(--muted);font-size:14px;font-weight:800;line-height:1.45}
+.zone-items{min-height:58px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start}
+.drag-chip{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 13px;border:2px solid var(--line);border-bottom-width:4px;border-radius:999px;background:#fff;color:var(--ink);font-family:var(--body-font);font-size:14px;font-weight:900;line-height:1.25;cursor:grab;user-select:none;touch-action:manipulation}
+.drag-chip.dragging{opacity:.55}
+.drag-chip.tap-selected{border-color:var(--blue);background:#e7fafd;color:var(--blue-deep);box-shadow:0 0 0 3px rgba(123,213,223,.3)}
+.drop-zone.over,.drop-zone.tap-ready{border-color:var(--blue);background:#f0fbfc}
+.drag-chip.good{border-color:var(--green);background:#eaffdc;color:var(--green-deep)}
+.drag-chip.bad{border-color:var(--red);background:#ffe3e3;color:var(--red-deep)}
+.vocab-report{padding:11px 14px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.drag-chip:focus-visible,.zone:focus-visible,.bank:focus-visible{outline:4px solid var(--yellow);outline-offset:2px}
+.mind-map-figure img{display:block;width:auto;max-width:100%;max-height:760px;margin:0 auto;object-fit:contain}
+.writing-figure{width:min(100%,640px);margin:12px auto 16px;padding:8px;border:2px solid var(--line);border-bottom-width:4px;border-radius:18px;background:#fff}
+.writing-figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:11px}
+.writing-figure figcaption{margin-top:7px;color:var(--muted);font-size:13px;font-weight:800;text-align:center}
+.card h3.retell-subtitle{margin-top:18px}
+.retell-model{border-color:#b9dde2;background:#f5fcfd}
+.retell-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.retell-card{min-width:0;padding:16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.retell-card strong{display:block;margin-bottom:6px;color:var(--blue-deep);font-size:18px;font-weight:900}
+.retell-card p{margin:0}
+.summary{margin-top:26px;padding:34px 24px;border:2px solid var(--line);border-bottom-width:6px;border-radius:24px;background:#7bd5df;color:var(--ink);text-align:center}
+.summary h2{margin:0 0 18px;color:#fff;font-size:44px;line-height:1.1;text-shadow:4px 4px 0 var(--ink)}
+.summary-lead{display:inline-block;max-width:100%;margin:0 0 16px;padding:10px 22px;border:2px solid rgba(255,255,255,.75);border-bottom-width:4px;border-radius:999px;background:rgba(255,255,255,.5);color:#fff;font-size:19px;font-weight:900}
+.summary-check{margin:0 auto 18px;padding:13px 18px;border:2px solid rgba(255,255,255,.75);border-bottom-width:4px;border-radius:16px;background:rgba(255,255,255,.28);color:#fff;font-size:16px;font-weight:900;line-height:1.5}
+.summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left}
+.summary-card{min-width:0;padding:14px 16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff;color:var(--ink)}
+.summary-card .h{margin-bottom:6px;font-size:18px;font-weight:900}
+.summary-card p{margin:0;font-family:var(--body-font);font-size:15px;font-weight:800;line-height:1.6}
+.summary-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.summary-pill{display:inline-flex;padding:4px 9px;border:2px solid #e8bd3c;border-radius:999px;background:var(--yellow);color:var(--ink);font-size:13px;font-weight:900;line-height:1.25}
+@media(pointer:coarse){.drag-chip{min-height:50px;font-size:15px;padding:9px 14px}.bank{min-height:104px}.zone-items{min-height:72px}}
+@media(max-width:700px){.zones,.summary-grid,.retell-overview{grid-template-columns:1fr}}
+@media(max-width:480px){.summary{padding:26px 14px}.summary h2{font-size:34px}.summary-lead{font-size:17px;border-radius:28px}.summary-check{font-size:15px}}
+.grammar-pattern-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.grammar-pattern{min-width:0;padding:16px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.grammar-pattern strong{display:block;color:var(--blue-deep);font-size:17px;font-weight:900}
+.grammar-formula{margin:9px 0;padding:9px 11px;border-radius:11px;background:#eaf9fb;color:var(--ink);font-size:14px;font-weight:900;line-height:1.45}
+.grammar-pattern p{margin:0}
+.grammar-example-list{display:grid;gap:10px;margin-top:14px}
+.grammar-sentence{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:2px solid #d8edf0;border-radius:14px;background:#f7fdfe;font-size:15px;font-weight:800;line-height:1.6}
+.grammar-sentence span{flex:0 0 auto;color:var(--green-deep);font-size:18px;font-weight:900}
+.watch-out{border-color:#f0a0a0;background:#fff1f1}
+.watch-out h3{color:var(--red-deep)}
+.grammar-quiz{display:grid;gap:14px;margin-top:16px}
+.grammar-question{padding:18px;border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;background:#fff}
+.grammar-question p{margin:0 0 10px;font-weight:900}
+.grammar-choices{display:grid;gap:9px}
+.grammar-choice{min-height:48px;padding:10px 13px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:#fff;color:var(--ink);text-align:left;font-family:var(--body-font);font-weight:800;cursor:pointer}
+.grammar-choice.selected{border-color:#e9a7c0;background:#fff0f5}
+.grammar-question.good{border-color:var(--green)}
+.grammar-question.bad{border-color:var(--red)}
+.grammar-choice:focus-visible{outline:4px solid var(--yellow);outline-offset:2px}
+.grammar-choice:active{transform:translateY(2px);border-bottom-width:2px}
+.footer-nav{margin-top:32px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap;min-width:0}
+.footer-nav a{min-height:52px;padding:12px 22px;border-color:var(--line);border-radius:16px;background:#7bd5df;color:#fff;font-size:16px;font-weight:900}
+.course-footer{margin-top:24px;color:var(--muted);font-size:14px;font-weight:700;text-align:center}
+@media(max-width:700px){.grammar-pattern-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+  <main class="page" id="top">
+    <nav class="topbar" aria-label="Course navigation"><a href="../../../levels/od-level-3.html">← OD Level 3</a><a href="../../../index.html">Home</a></nav>
+    <header class="hero">
+      <p class="eyebrow">OD Level 3 · Unit 17</p>
+      <h1>My Journey with Captain Magellan</h1>
+      <p class="unit-title">Think · Explain · Write</p>
+      <p class="goal">Goal: Use maps and dates to follow a long voyage and give clear directions for movement and safety.</p>
+    </header>
+    <nav class="map" aria-label="Learning map"><a href="#vocabulary">Words</a><a href="#knowledge">Reading</a><a href="#grammar">Grammar</a><a href="#writing">Writing</a></nav>
+
+    <section class="section" id="vocabulary">
+      <h2>1 Key Vocabulary</h2>
+      <p class="purpose">Goal: use the picture, then tap or drag each word into the correct group.</p>
+      <figure class="vocab-figure"><img src="assets/images/vocabulary.webp" alt="Ten-picture vocabulary grid for My Journey with Captain Magellan"><figcaption>Look from left to right, top row first, then bottom row.</figcaption></figure>
+      <div class="card vocab-activity" data-activity="vocab-sort">
+        <h3>Sort the Words</h3>
+        <p class="sort-label">Move every word from the word bank to the best group.</p>
+        <div class="bank drop-zone" id="vocab-bank" data-zone="bank" role="button" tabindex="0" aria-label="Vocabulary word bank"><button class="drag-chip" type="button" draggable="true" data-id="v1" data-target="places" aria-pressed="false">island</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v2" data-target="weather" aria-pressed="false">windy</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v3" data-target="places" aria-pressed="false">waterfall</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v4" data-target="weather" aria-pressed="false">clouds</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v5" data-target="weather" aria-pressed="false">hail</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v6" data-target="places" aria-pressed="false">coast</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v7" data-target="weather" aria-pressed="false">fog</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v8" data-target="weather" aria-pressed="false">storm</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v9" data-target="weather" aria-pressed="false">lightning</button>
+<button class="drag-chip" type="button" draggable="true" data-id="v10" data-target="places" aria-pressed="false">river</button></div>
+        <div class="zones"><div class="zone drop-zone" data-zone="places" role="button" tabindex="0"><h3>Land and Water</h3><small>Places and features that can appear on a travel map.</small><div class="zone-items"></div></div>
+<div class="zone drop-zone" data-zone="weather" role="button" tabindex="0"><h3>Weather</h3><small>Conditions travelers may meet during a long journey.</small><div class="zone-items"></div></div></div>
+        <div class="actions"><button class="action" id="check-vocabulary" type="button">Check Answers</button><button class="action secondary" id="reset-vocabulary" type="button">Start Over</button></div>
+        <p class="report vocab-report" id="vocabulary-report" aria-live="polite">Words left: 10 (done 0 / 10)</p>
+      </div>
+      <div class="card"><h3>Useful phrases</h3><div class="phrase-row"><span class="chip">trade for</span><span class="chip">sail through</span><span class="chip">get back to</span><span class="chip">look up to</span><span class="chip">be excited to</span></div></div>
+    </section>
+
+    <section class="section" id="knowledge">
+      <h2>2 Knowledge List Guide</h2>
+      <p class="purpose">Goal: use the reading skill to organize key information.</p>
+      <div class="card"><h3>Read Maps</h3><p>A map is a flat drawing of an area. Use its labels, land shapes, water, and route lines to understand where travelers go.</p><div class="skill-grid"><div class="mini-card"><strong>Find</strong><span>Locate Spain, South America, the Pacific Ocean, Indonesia, and Mactan.</span></div>
+<div class="mini-card"><strong>Follow</strong><span>Trace the route westward and connect each place to the journal dates.</span></div></div></div>
+      <div class="card"><h3>Reading anchors</h3><ul class="point-list"><li>Ten-year-old Juan leaves Spain with Magellan, 250 men, and five ships in 1519.</li>
+<li>The ships reach South America, sail through a strait, and cross the Pacific Ocean.</li>
+<li>Magellan dies in a battle on Mactan, but the remaining crew continues toward Indonesia.</li>
+<li>Only one ship and eighteen men return to Spain in 1522 after sailing around the world.</li></ul></div>
+    </section>
+
+    <section class="section" id="mind-map">
+      <h2>3 Mind Map Workshop</h2>
+      <p class="purpose">Goal: organize the reading and retell it in order.</p>
+      
+      <div class="retell-overview">
+        <article class="retell-card"><strong>Words</strong><p>Spain, South America, Pacific Ocean, Mactan, Indonesia, home</p></article>
+        <article class="retell-card"><strong>Story</strong><p>Juan&#x27;s dated journal and route map follow Magellan&#x27;s difficult voyage from Spain around the world and back home.</p></article>
+        <article class="retell-card"><strong>Big Question</strong><p>How do the map, dates, and journal entries help us understand Juan&#x27;s journey?</p></article>
+      </div>
+      <div class="card model retell-model"><h3>Try this retell</h3><p>Juan is ten years old when he leaves Spain on Magellan&#x27;s ship in September 1519. Five ships and 250 men sail toward South America. They cross storms, reach the coast, and sail through a narrow strait into the Pacific Ocean. The voyage is long, and food and water become scarce. After reaching Guam and other islands, Magellan dies in a battle on Mactan in 1521. The crew continues to Indonesia and fills the ships with spices. Only one ship returns to Spain in September 1522. Eighteen men come home, and Juan has sailed around the world.</p></div>
+    </section>
+
+    <section class="section" id="grammar">
+      <h2>4 Grammar and Expression</h2>
+      <p class="purpose">Goal: understand the pattern, study examples, and use the grammar in a clear sentence.</p>
+      <div class="card"><h3>Imperatives and prepositions of movement</h3><div class="rule-grid"><div class="rule"><strong>Positive imperative</strong><span>Use the base verb to tell someone what to do: Go into a building.</span></div>
+<div class="rule"><strong>Negative imperative</strong><span>Use don&#x27;t + base verb to tell someone what not to do: Don&#x27;t drive through floodwater.</span></div>
+<div class="rule"><strong>Be polite</strong><span>Add please at the beginning or end: Please stay here. Stay here, please.</span></div>
+<div class="rule"><strong>Show direction</strong><span>Use into, out of, up, down, over, under, from, to, around, and through.</span></div></div></div>
+      <div class="card"><h3>Pattern Builder</h3><p>Read each pattern from left to right. Then say the example aloud.</p><div class="grammar-pattern-grid"><article class="grammar-pattern"><strong>Do</strong><div class="grammar-formula">base verb + place / object</div><p>Sail through the strait.</p></article>
+<article class="grammar-pattern"><strong>Don&#x27;t</strong><div class="grammar-formula">Don&#x27;t + base verb + place / object</div><p>Don&#x27;t go out in the storm.</p></article>
+<article class="grammar-pattern"><strong>Please</strong><div class="grammar-formula">Please + imperative / imperative + please</div><p>Please move into the building.</p></article>
+<article class="grammar-pattern"><strong>Movement</strong><div class="grammar-formula">verb + movement preposition + place</div><p>The ship sailed from Spain to Indonesia.</p></article></div></div>
+      <div class="card"><h3>Examples in Context</h3><div class="grammar-example-list"><div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>Go into a safe building.</div>
+<div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>Don&#x27;t drive through flooding water.</div>
+<div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>Please move away from the coast.</div>
+<div class="grammar-sentence"><span aria-hidden="true">&#10003;</span>The ships sailed around South America and through the strait.</div></div></div>
+      <div class="card watch-out"><h3>Watch Out!</h3><p>Use the base form after don&#x27;t: Don&#x27;t leave, not Don&#x27;t leaves. Around means moving in a circle or along different sides; ground is not a movement preposition.</p></div>
+      <div class="card expression"><h3>Expression to remember</h3><p>Give a clear safety direction: Please go into a building and stay there.</p></div>
+      <div class="card" data-activity="grammar-practice">
+        <h3>Grammar Practice</h3>
+        <p>Choose one answer for each sentence. Then check your work.</p>
+        <div class="grammar-quiz"><article class="grammar-question" data-answer="0"><p>1. ___ into a safe building.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">Go</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">Goes</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">Going</button></div></article>
+<article class="grammar-question" data-answer="1"><p>2. Don&#x27;t ___ through flooding water.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">drives</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">drive</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">driving</button></div></article>
+<article class="grammar-question" data-answer="0"><p>3. The ship sailed ___ Spain to Indonesia.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">from</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">under</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">out</button></div></article>
+<article class="grammar-question" data-answer="0"><p>4. We drove ___ the mountains.</p><div class="grammar-choices"><button class="grammar-choice" type="button" data-choice="0" aria-pressed="false">through</button>
+<button class="grammar-choice" type="button" data-choice="1" aria-pressed="false">into of</button>
+<button class="grammar-choice" type="button" data-choice="2" aria-pressed="false">from to</button></div></article></div>
+        <div class="actions"><button class="action" id="check-grammar" type="button">Check Answers</button><button class="action secondary" id="reset-grammar" type="button">Start Over</button></div>
+        <p class="report" id="grammar-report" aria-live="polite">Choose one answer for each question.</p>
+      </div>
+    </section>
+
+    <section class="section" id="challenge">
+      <h2>5 Challenge Practice</h2>
+      <p class="purpose">Goal: combine reading clues, vocabulary, and grammar to solve each problem.</p>
+      <div class="quiz"><article class="question" data-answer="0"><p>1. How do the route map and journal dates work together?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">They show both where the crew traveled and when events happened.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">They prove that all five ships followed different routes home.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">They explain only how Juan felt about the weather.</button></div></article>
+<article class="question" data-answer="0"><p>2. Only one ship and eighteen men return to Spain. What does this detail suggest?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">The voyage was long and dangerous.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">The crew chose to return with fewer people for fun.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">The Pacific crossing was short and easy.</button></div></article>
+<article class="question" data-answer="0"><p>3. Which event happens after the battle on Mactan but before the return to Spain?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">The crew reaches Indonesia and collects spices.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Juan first leaves Spain with five ships.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">The ships enter the Pacific for the first time.</button></div></article>
+<article class="question" data-answer="2"><p>4. Which direction correctly combines an imperative with movement prepositions?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">Don&#x27;t sailing from the island through to Spain.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Sails through the strait, then travel at the coast.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">Sail through the strait, then travel from the island to the coast.</button></div></article>
+<article class="question" data-answer="2"><p>5. A storm is moving toward the coast. Which safety instruction is clearest?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">Please moving around the storm.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Don&#x27;t to go out of safe.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">Please move away from the coast and go into a safe building.</button></div></article>
+<article class="question" data-answer="0"><p>6. Which statement best summarizes the expedition?</p><div class="choices"><button class="choice" type="button" data-choice="0" aria-pressed="false">The crew completes a journey around the world despite loss, danger, and leadership changes.</button>
+<button class="choice" type="button" data-choice="1" aria-pressed="false">Magellan and all five ships return safely to Spain together.</button>
+<button class="choice" type="button" data-choice="2" aria-pressed="false">Juan remains on Mactan and never reaches Indonesia.</button></div></article></div>
+      <div class="actions"><button class="action" id="check-challenge" type="button">Check Answers</button><button class="action secondary" id="reset-challenge" type="button">Start Over</button></div>
+      <p class="report" id="challenge-report" aria-live="polite">Choose one answer for each question.</p>
+    </section>
+
+    <section class="section" id="writing">
+      <h2>6 Writing Task</h2>
+      <p class="purpose">Goal: plan a paragraph and write it on paper.</p>
+      <div class="card"><h3>Write about a trip you took to a new place.</h3><p>Organize the trip with before, first, next, then, and after. Use movement prepositions to show the route.</p></div>
+      <div class="card model"><h3>Model paragraph</h3><figure class="writing-figure"><img src="assets/images/writing-model.webp" alt="Picture support for the model paragraph: Write about a trip you took to a new place" loading="lazy"><figcaption>Look at the picture, then read the model paragraph.</figcaption></figure><p>We packed our bags before we left the house. First, we drove out of town. Next, we drove around a lake. Then we drove through the mountains. We were happy to arrive at the ocean after we drove for hours.</p></div>
+      <div class="card"><h3>Sentence frames</h3><div class="frames"><div class="frame">Before we left, we ___.</div>
+<div class="frame">First, we traveled from ___ to ___.</div>
+<div class="frame">Next, we went around / through ___.</div>
+<div class="frame">We arrived after ___.</div></div></div>
+      <div class="card paper-note"><h3>Paper task</h3><p>Write your complete paragraph neatly on paper. Check capitals, punctuation, and the unit grammar. Then give it to your teacher.</p></div>
+    </section>
+
+    <section class="section summary" id="wrap-up">
+      <h2>7 Wrap-Up</h2>
+      <p class="summary-lead">Great work! Check what you can do now.</p>
+      <div class="summary-check">Goal: review the unit words, reading skill, grammar, and paper writing.</div>
+      <div class="summary-grid"><div class="summary-card"><div class="h">Words</div><p>I can sort map-place and weather words.</p><div class="summary-pills"><span class="summary-pill">island</span><span class="summary-pill">windy</span><span class="summary-pill">waterfall</span><span class="summary-pill">clouds</span></div></div>
+<div class="summary-card"><div class="h">Reading</div><p>I can follow a journey on a map.</p></div>
+<div class="summary-card"><div class="h">Grammar</div><p>I can use imperatives and movement prepositions.</p></div>
+<div class="summary-card"><div class="h">Writing</div><p>I can write about a trip on paper.</p></div></div>
+    </section>
+
+    <nav class="footer-nav" aria-label="Page shortcuts"><a href="#top">Back to Top</a><a href="#vocabulary">Words</a><a href="#challenge">Practice</a><a href="#writing">Paper Draft</a></nav>
+    <footer class="course-footer">OD3 Unit 17 · My Journey with Captain Magellan</footer>
+  </main>
+  <script>
+const vocabActivity=document.querySelector('[data-activity="vocab-sort"]');
+if(vocabActivity){
+  const vocabBank=vocabActivity.querySelector('#vocab-bank');
+  const vocabChips=[...vocabActivity.querySelectorAll('.drag-chip')];
+  const vocabDrops=[vocabBank,...vocabActivity.querySelectorAll('.zone')];
+  const vocabReport=vocabActivity.querySelector('#vocabulary-report');
+  let selectedVocab=null;
+  let draggedVocabId='';
+
+  const vocabBox=(drop)=>drop.classList.contains('zone')?drop.querySelector('.zone-items'):drop;
+  const vocabZone=(chip)=>chip.parentElement.closest('[data-zone]').dataset.zone;
+  const clearVocabMarks=()=>vocabChips.forEach((chip)=>chip.classList.remove('good','bad'));
+  const clearVocabSelection=()=>{
+    vocabChips.forEach((chip)=>{chip.classList.remove('tap-selected');chip.setAttribute('aria-pressed','false');});
+    vocabDrops.forEach((drop)=>drop.classList.remove('tap-ready','over'));
+    selectedVocab=null;
+  };
+  const updateVocabReport=()=>{
+    const done=vocabChips.filter((chip)=>vocabZone(chip)!=='bank').length;
+    vocabReport.textContent=`Words left: ${vocabChips.length-done} (done ${done} / ${vocabChips.length})`;
+  };
+  const moveVocab=(chip,drop)=>{
+    vocabBox(drop).appendChild(chip);
+    clearVocabMarks();
+    updateVocabReport();
+    clearVocabSelection();
+  };
+  const selectVocab=(chip)=>{
+    if(selectedVocab===chip){clearVocabSelection();return;}
+    clearVocabSelection();
+    selectedVocab=chip;
+    chip.classList.add('tap-selected');
+    chip.setAttribute('aria-pressed','true');
+    vocabDrops.forEach((drop)=>drop.classList.add('tap-ready'));
+  };
+
+  vocabChips.forEach((chip)=>{
+    chip.addEventListener('dragstart',(event)=>{
+      draggedVocabId=chip.dataset.id;
+      chip.classList.add('dragging');
+      event.dataTransfer.effectAllowed='move';
+      event.dataTransfer.setData('text/plain',draggedVocabId);
+    });
+    chip.addEventListener('dragend',()=>chip.classList.remove('dragging'));
+  });
+  vocabDrops.forEach((drop)=>{
+    drop.addEventListener('dragover',(event)=>event.preventDefault());
+    drop.addEventListener('dragenter',()=>drop.classList.add('over'));
+    drop.addEventListener('dragleave',(event)=>{if(!drop.contains(event.relatedTarget))drop.classList.remove('over');});
+    drop.addEventListener('drop',(event)=>{
+      event.preventDefault();
+      const id=event.dataTransfer.getData('text/plain')||draggedVocabId;
+      const chip=vocabChips.find((item)=>item.dataset.id===id);
+      if(chip)moveVocab(chip,drop);
+    });
+  });
+  vocabActivity.addEventListener('click',(event)=>{
+    const chip=event.target.closest('.drag-chip');
+    if(chip){selectVocab(chip);return;}
+    const drop=event.target.closest('.drop-zone');
+    if(drop&&selectedVocab){moveVocab(selectedVocab,drop);}
+  });
+  vocabActivity.addEventListener('keydown',(event)=>{
+    if(event.key!=='Enter'&&event.key!==' ')return;
+    const chip=event.target.closest('.drag-chip');
+    const drop=event.target.closest('.drop-zone');
+    if(chip){event.preventDefault();selectVocab(chip);}
+    else if(drop&&selectedVocab){event.preventDefault();moveVocab(selectedVocab,drop);}
+  });
+  vocabActivity.querySelector('#check-vocabulary').addEventListener('click',()=>{
+    let correct=0;
+    vocabChips.forEach((chip)=>{
+      const ok=vocabZone(chip)===chip.dataset.target;
+      chip.classList.toggle('good',ok);
+      chip.classList.toggle('bad',!ok);
+      if(ok)correct++;
+    });
+    vocabReport.textContent=correct===vocabChips.length
+      ?`Check result: ${correct} / ${vocabChips.length}, all correct!`
+      :`Check result: ${correct} / ${vocabChips.length} (${vocabChips.length-correct} still need a change)`;
+    clearVocabSelection();
+  });
+  vocabActivity.querySelector('#reset-vocabulary').addEventListener('click',()=>{
+    clearVocabSelection();
+    clearVocabMarks();
+    [...vocabChips].sort(()=>Math.random()-.5).forEach((chip)=>vocabBank.appendChild(chip));
+    updateVocabReport();
+  });
+  updateVocabReport();
+}
+
+const grammarActivity=document.querySelector('[data-activity="grammar-practice"]');
+if(grammarActivity){
+  const grammarQuestions=[...grammarActivity.querySelectorAll('.grammar-question')];
+  const grammarReport=grammarActivity.querySelector('#grammar-report');
+
+  grammarQuestions.forEach((question)=>{
+    question.querySelectorAll('.grammar-choice').forEach((button)=>{
+      button.addEventListener('click',()=>{
+        question.querySelectorAll('.grammar-choice').forEach((item)=>{
+          item.classList.remove('selected');
+          item.setAttribute('aria-pressed','false');
+        });
+        button.classList.add('selected');
+        button.setAttribute('aria-pressed','true');
+        question.classList.remove('good','bad');
+      });
+    });
+  });
+
+  grammarActivity.querySelector('#check-grammar').addEventListener('click',()=>{
+    let correct=0;
+    let answered=0;
+    grammarQuestions.forEach((question)=>{
+      const selected=question.querySelector('.grammar-choice.selected');
+      question.classList.remove('good','bad');
+      if(!selected)return;
+      answered+=1;
+      const isCorrect=Number(selected.dataset.choice)===Number(question.dataset.answer);
+      question.classList.add(isCorrect?'good':'bad');
+      if(isCorrect)correct+=1;
+    });
+    if(answered<grammarQuestions.length){
+      grammarReport.textContent=`Answer all ${grammarQuestions.length} questions before checking.`;
+    }else if(correct===grammarQuestions.length){
+      grammarReport.textContent=`Excellent! ${correct}/${grammarQuestions.length} correct.`;
+    }else{
+      grammarReport.textContent=`You have ${correct}/${grammarQuestions.length} correct. Check the red cards and try again.`;
+    }
+  });
+
+  grammarActivity.querySelector('#reset-grammar').addEventListener('click',()=>{
+    grammarQuestions.forEach((question)=>{
+      question.classList.remove('good','bad');
+      question.querySelectorAll('.grammar-choice').forEach((item)=>{
+        item.classList.remove('selected');
+        item.setAttribute('aria-pressed','false');
+      });
+    });
+    grammarReport.textContent='Choose one answer for each question.';
+  });
+}
+
+const questions=[...document.querySelectorAll('.question')];
+questions.forEach((question)=>{
+  question.querySelectorAll('.choice').forEach((button)=>{
+    button.addEventListener('click',()=>{
+      question.querySelectorAll('.choice').forEach((item)=>{
+        item.classList.remove('selected');
+        item.setAttribute('aria-pressed','false');
+      });
+      button.classList.add('selected');
+      button.setAttribute('aria-pressed','true');
+      question.classList.remove('good','bad');
+    });
+  });
+});
+
+const report=document.querySelector('#challenge-report');
+document.querySelector('#check-challenge').addEventListener('click',()=>{
+  let correct=0;
+  let answered=0;
+  questions.forEach((question)=>{
+    const selected=question.querySelector('.choice.selected');
+    question.classList.remove('good','bad');
+    if(!selected){return;}
+    answered+=1;
+    if(Number(selected.dataset.choice)===Number(question.dataset.answer)){
+      correct+=1;
+      question.classList.add('good');
+    }else{
+      question.classList.add('bad');
+    }
+  });
+  if(answered<questions.length){
+    report.textContent=`Answer all ${questions.length} questions before checking.`;
+  }else if(correct===questions.length){
+    report.textContent=`Excellent! ${correct}/${questions.length} correct.`;
+  }else{
+    report.textContent=`You have ${correct}/${questions.length} correct. Check the red cards and try again.`;
+  }
+});
+
+document.querySelector('#reset-challenge').addEventListener('click',()=>{
+  questions.forEach((question)=>{
+    question.classList.remove('good','bad');
+    question.querySelectorAll('.choice').forEach((item)=>{
+      item.classList.remove('selected');
+      item.setAttribute('aria-pressed','false');
+    });
+  });
+  report.textContent='Choose one answer for each question.';
+});
+</script>
+</body>
+</html>

@@ -8,3 +8,5 @@ __pycache__/
 *.zip
 .venv/
 venv/
+.deploy-cache/
+.deploy.local.json

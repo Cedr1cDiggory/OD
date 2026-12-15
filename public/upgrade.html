@@ -476,7 +476,7 @@
       const params = new URLSearchParams(window.location.search);
       const level = params.get('level');
       const unit = params.get('unit');
-      const validLevel = /^(od1|od2)$/.test(level || '');
+      const validLevel = /^(od1|od2|od3)$/.test(level || '');
       const validUnit = /^(0[4-9]|1[0-8])$/.test(unit || '');
 
       if (validLevel && validUnit) {

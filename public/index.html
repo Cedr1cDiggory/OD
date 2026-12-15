@@ -89,6 +89,7 @@ a{text-decoration:none;color:inherit;touch-action:manipulation;-webkit-tap-highl
 @media(max-width:920px){.topbar-inner{align-items:flex-start;}.brand-logo{width:210px;height:72px;}.hero::after{width:260px;right:-50px;bottom:-32px;opacity:.48;}.hero-grid{max-width:100%;}.level-section::after{width:210px;opacity:.12;}.quick-strip,.levels{grid-template-columns:repeat(2,minmax(0,1fr));}.section-head{align-items:flex-start;flex-direction:column;}.path-grid,.bottom-links{grid-template-columns:minmax(0,1fr);}}
 @media(max-width:560px){body{font-size:17px;overflow-x:hidden;}.shell{padding-left:12px;padding-right:12px;}.topbar{margin-left:-12px;margin-right:-12px;padding-left:12px;padding-right:12px;}.topbar-inner{display:grid;grid-template-columns:minmax(0,1fr);}.brand-logo{width:198px;height:68px;}.nav{justify-content:flex-start;}.hero{padding:28px 16px;min-height:300px;}.hero::after{width:220px;right:-74px;bottom:-38px;opacity:.28;}.hero h1{font-size:34px;text-shadow:2px 2px 0 rgba(52,66,68,.24);}.hero-copy{font-size:16px;}.quick-strip,.levels,.floating-wrap{grid-template-columns:minmax(0,1fr);}.quick-card,.path-card{grid-template-columns:64px minmax(0,1fr);}.big-link{min-height:118px;padding:16px;}.big-link strong{font-size:28px;}}
   </style>
+<link rel="stylesheet" href="assets/learning.css">
 </head>
 <body>
   <header class="topbar">
@@ -116,6 +117,7 @@ a{text-decoration:none;color:inherit;touch-action:manipulation;-webkit-tap-highl
       </div>
     </section>
 
+    <div data-learning-panel="home" data-prefix=""></div>
     <div class="quick-strip" aria-label="学习流程">
       <div class="quick-card"><img src="assets/images/course-od-hd.webp" alt=""><div><strong>看图认词</strong><span>picture first</span></div></div>
       <div class="quick-card"><img src="assets/images/course-reading-hd.webp" alt=""><div><strong>阅读复述</strong><span>read and tell</span></div></div>
@@ -145,13 +147,13 @@ a{text-decoration:none;color:inherit;touch-action:manipulation;-webkit-tap-highl
           <div class="level-top"><span class="level-badge">3</span></div>
           <h3>OD Level 3</h3>
           <p>加强非虚构阅读、观点表达和主题写作，让孩子能讲清原因和细节。</p>
-          <span class="cta">查看安排</span>
+          <span class="cta">进入 Level 3</span>
         </a>
         <a class="level-card" href="levels/od-level-4.html">
           <div class="level-top"><span class="level-badge">4</span></div>
           <h3>OD Level 4</h3>
           <p>面向高阶阅读理解与项目式输出，训练信息整理、复述和书面表达。</p>
-          <span class="cta">查看安排</span>
+          <span class="cta">正在开发...</span>
         </a>
       </div>
     </section>
@@ -182,5 +184,6 @@ a{text-decoration:none;color:inherit;touch-action:manipulation;-webkit-tap-highl
       <p>添加老师，领取试听课和学习规划。</p>
     </div>
   </aside>
+<script src="assets/learning.js"></script>
 </body>
 </html>
